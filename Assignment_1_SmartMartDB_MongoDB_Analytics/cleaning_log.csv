@@ -1,0 +1,21 @@
+Collection,Check,Status,Finding / evidence,Action / fix,Before count,After count
+Customers,Duplicate customer IDs,Pass,"0 duplicates; 5 unique customerId values (101-105)","No correction required",5,5
+Customers,Duplicate email addresses,Pass,"0 duplicates; 5 unique email values","No correction required",5,5
+Customers,Missing required fields,Pass,"0 records missing customerId, name, email, city or age","No correction required",5,5
+Customers,Data types,Pass,"0 type errors; customerId and age are numbers; name, email and city are strings","No correction required",5,5
+Customers,Age range,Pass,"All ages are within 22-28 (positive and realistic)","No correction required",5,5
+Customers,City spelling / category variants,Pass,"Delhi (2), Mumbai (1), Jaipur (1), Bangalore (1); no invalid or variant city labels","No correction required",5,5
+Products,Duplicate product IDs,Pass,"0 duplicates; 5 unique productId values (201-205)","No correction required",5,5
+Products,Missing required fields,Pass,"0 records missing productId, productName, category, price or stock","No correction required",5,5
+Products,Data types,Pass,"0 type errors; productId, price and stock are numbers; productName and category are strings","No correction required",5,5
+Products,Price and stock range,Pass,"All prices are positive (1500-55000); all stock values are zero or positive (10-25)","No correction required",5,5
+Products,Category consistency,Pass,"Electronics (3), Fashion (1), Accessories (1); no variant labels","No correction required",5,5
+Orders,Duplicate order IDs,Pass,"0 duplicates; 5 unique orderId values (301-305)","No correction required",5,5
+Orders,Missing required fields,Pass,"0 records missing orderId, customerId, items, orderDate, totalAmount or status","No correction required",5,5
+Orders,Data types and date validity,Pass,"0 type errors; all 5 orderDate values are valid BSON dates (2026-11-10 to 2026-11-20)","No correction required",5,5
+Orders,Item quantity and price ranges,Pass,"All line-item quantities (1-2) and prices (1500-55000) are positive; no empty items arrays","No correction required",5,5
+Orders,Broken customer references,Pass,"0 broken links; every Orders.customerId (101-105) exists in Customers","No correction required",5,5
+Orders,Broken product references,Pass,"0 broken links; every Orders.items.productId (201-205) exists in Products","No correction required",5,5
+Orders,Order total arithmetic,Pass,"All 5 totalAmount values equal the sum of quantity x price across line items","No correction required",5,5
+Orders,Order status values,Pass,"Delivered (2), Shipped (2), Pending (1); no invalid status labels","No correction required",5,5
+All collections,Final document counts,Pass,"Customers = 5, Products = 5, Orders = 5; 15 documents total","No data deleted or changed",15,15

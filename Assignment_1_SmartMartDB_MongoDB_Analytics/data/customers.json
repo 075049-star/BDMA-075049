@@ -1,0 +1,37 @@
+[
+  {
+    "customerId": 101,
+    "name": "Rahul Sharma",
+    "email": "rahul@gmail.com",
+    "city": "Delhi",
+    "age": 24
+  },
+  {
+    "customerId": 102,
+    "name": "Priya Verma",
+    "email": "priya@gmail.com",
+    "city": "Mumbai",
+    "age": 26
+  },
+  {
+    "customerId": 103,
+    "name": "Aman Singh",
+    "email": "aman@gmail.com",
+    "city": "Delhi",
+    "age": 22
+  },
+  {
+    "customerId": 104,
+    "name": "Neha Gupta",
+    "email": "neha@gmail.com",
+    "city": "Jaipur",
+    "age": 25
+  },
+  {
+    "customerId": 105,
+    "name": "Rohit Kumar",
+    "email": "rohit@gmail.com",
+    "city": "Bangalore",
+    "age": 28
+  }
+]

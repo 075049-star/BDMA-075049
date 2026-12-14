@@ -1,0 +1,82 @@
+[
+  {
+    "orderId": 301,
+    "customerId": 101,
+    "items": [
+      {
+        "productId": 201,
+        "quantity": 1,
+        "price": 55000
+      }
+    ],
+    "orderDate": "2026-11-10",
+    "totalAmount": 55000,
+    "status": "Delivered"
+  },
+  {
+    "orderId": 302,
+    "customerId": 102,
+    "items": [
+      {
+        "productId": 202,
+        "quantity": 1,
+        "price": 20000
+      },
+      {
+        "productId": 204,
+        "quantity": 1,
+        "price": 3000
+      }
+    ],
+    "orderDate": "2026-11-12",
+    "totalAmount": 23000,
+    "status": "Shipped"
+  },
+  {
+    "orderId": 303,
+    "customerId": 103,
+    "items": [
+      {
+        "productId": 203,
+        "quantity": 2,
+        "price": 2500
+      }
+    ],
+    "orderDate": "2026-11-15",
+    "totalAmount": 5000,
+    "status": "Delivered"
+  },
+  {
+    "orderId": 304,
+    "customerId": 104,
+    "items": [
+      {
+        "productId": 205,
+        "quantity": 1,
+        "price": 1500
+      }
+    ],
+    "orderDate": "2026-11-18",
+    "totalAmount": 1500,
+    "status": "Pending"
+  },
+  {
+    "orderId": 305,
+    "customerId": 105,
+    "items": [
+      {
+        "productId": 201,
+        "quantity": 1,
+        "price": 55000
+      },
+      {
+        "productId": 203,
+        "quantity": 1,
+        "price": 2500
+      }
+    ],
+    "orderDate": "2026-11-20",
+    "totalAmount": 57500,
+    "status": "Shipped"
+  }
+]

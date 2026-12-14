@@ -1,0 +1,6 @@
+orderId,customerId,items,orderDate,totalAmount,status
+301,101,"[{""productId"": 201, ""quantity"": 1, ""price"": 55000}]",2026-11-10,55000,Delivered
+302,102,"[{""productId"": 202, ""quantity"": 1, ""price"": 20000}, {""productId"": 204, ""quantity"": 1, ""price"": 3000}]",2026-11-12,23000,Shipped
+303,103,"[{""productId"": 203, ""quantity"": 2, ""price"": 2500}]",2026-11-15,5000,Delivered
+304,104,"[{""productId"": 205, ""quantity"": 1, ""price"": 1500}]",2026-11-18,1500,Pending
+305,105,"[{""productId"": 201, ""quantity"": 1, ""price"": 55000}, {""productId"": 203, ""quantity"": 1, ""price"": 2500}]",2026-11-20,57500,Shipped

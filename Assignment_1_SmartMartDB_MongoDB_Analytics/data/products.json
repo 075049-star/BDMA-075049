@@ -1,0 +1,37 @@
+[
+  {
+    "productId": 201,
+    "productName": "Laptop",
+    "category": "Electronics",
+    "price": 55000,
+    "stock": 10
+  },
+  {
+    "productId": 202,
+    "productName": "Mobile",
+    "category": "Electronics",
+    "price": 20000,
+    "stock": 15
+  },
+  {
+    "productId": 203,
+    "productName": "Shoes",
+    "category": "Fashion",
+    "price": 2500,
+    "stock": 20
+  },
+  {
+    "productId": 204,
+    "productName": "Watch",
+    "category": "Accessories",
+    "price": 3000,
+    "stock": 12
+  },
+  {
+    "productId": 205,
+    "productName": "Headphones",
+    "category": "Electronics",
+    "price": 1500,
+    "stock": 25
+  }
+]
